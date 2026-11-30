@@ -7,7 +7,7 @@
 #include "HASH_1.c"
 #undef main
 
-#define REPEATS 3
+#define REPEATS 30
 
 // generates a random DNA string (same method as evaluation.c)
 char *generateDNA(int n) {
